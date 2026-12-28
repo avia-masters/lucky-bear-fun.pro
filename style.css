@@ -1,82 +1,20 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
-/* === Глобальные переменные (из донора) === */
 :root {
     --bg-primary: 12 15 18;
     --bg-secondary: 23 27 33;
-    --bg-tertiary: 35 42 51;
     --bg-elevated: 18 22 27;
     --bg-surface: 18 22 27;
-    --bg-inverted: 255 255 255;
-    --bg-scrim: 0 0 0/0.8;
-    --bg-static-white: 255 255 255;
-    --bg-static-white-subtle: 255 255 255/0.16;
-    --bg-static-black: 0 0 0;
-    --bg-static-black-subtle: 0 0 0/0.16;
-    --bg-informative: 0 144 255;
-    --bg-informative-subtle: 0 144 255/0.12;
-    --bg-positive: 0 159 66;
-    --bg-positive-subtle: 0 159 66/0.12;
-    --bg-warning: 217 166 0;
-    --bg-warning-subtle: 217 166 0/0.12;
-    --bg-negative: 234 62 0;
-    --bg-negative-subtle: 234 62 0/0.12;
     --bg-accent: 0 144 255;
-    --bg-accent-subtle: 0 102 236/0.12;
-    --border-container: 162 174 189/0.12;
-    --border-divider: 162 174 189/0.12;
-    --border-inverted: 12 15 18;
-    --border-static: 255 255 255/0.16;
-    --border-positive: 0 159 66;
-    --border-negative: 234 62 0;
-    --border-focus: 0 102 236/0.56;
-    --border-focus-static: 255 255 255/0.64;
     --content-primary: 233 237 242;
     --content-secondary: 150 161 176;
     --content-tertiary: 109 122 139;
-    --content-inverted: 12 15 18;
     --content-on-accent: 0 0 0;
-    --content-static-white-primary: 255 255 255;
-    --content-static-white-secondary: 255 255 255/0.64;
-    --content-static-white-tertiary: 255 255 255/0.48;
-    --content-static-black: 0 0 0;
-    --content-informative: 0 144 255;
-    --content-positive: 0 159 66;
-    --content-warning: 217 166 0;
-    --content-negative: 234 62 0;
+    --border-container: 162 174 189 / 0.12;
     --btn-primary: 0 144 255;
     --btn-primary-hover: 19 121 255;
-    --control-neutral: 162 174 189/0.12;
-    --control-neutral-hover: 162 174 189/0.16;
-    --btn-static-primary: 255 255 255;
-    --btn-static-primary-hover: 255 255 255/0.96;
-    --btn-static-secondary: 255 255 255/0.24;
-    --btn-static-secondary-hover: 255 255 255/0.28;
-    --btn-negative: 234 62 0/0.12;
-    --btn-negative-hover: 234 62 0/0.16;
-    --btn-content-accent: 0 144 255;
-    --btn-content-accent-hover: 19 121 255;
-    --btn-content-primary: 233 237 242;
-    --btn-content-primary-hover: 255 255 255;
-    --btn-content-secondary: 136 148 164;
-    --btn-content-secondary-hover: 150 161 176;
-    --btn-content-negative: 234 62 0;
-    --btn-content-negative-hover: 255 82 20;
-    --btn-content-static-white-primary: 255 255 255;
-    --btn-content-static-white-primary-hover: 255 255 255/0.8;
-    --btn-content-static-white-secondary: 255 255 255/0.64;
-    --btn-content-static-white-secondary-hover: 255 255 255/0.48;
-    --tab-base-accent: 162 174 189/0.08;
-    --tab-base-accent-hover: 162 174 189/0.16;
-    --tab-base-accent-selected: 0 144 255;
-    --tab-segment-neutral-hover: 162 174 189/0.08;
-    --tab-segment-neutral-selected: 162 174 189/0.16;
-    --tab-ghost-neutral-hover: 162 174 189/0.08;
-    --tab-ghost-neutral-selected: 162 174 189/0.16;
-    --tab-ghost-accent-hover: 162 174 189/0.08;
-    --tab-ghost-accent-selected: 0 144 255;
-    --bg-notification-badge: 255 68 0;
-    --bg-vip-badge: 0 144 255;
+    --control-neutral: 162 174 189 / 0.12;
+    --control-neutral-hover: 162 174 189 / 0.16;
 }
 
 .dark { color-scheme: dark; }
@@ -90,29 +28,12 @@ body {
     overflow-x: hidden;
 }
 
-/* === Утилиты и Скроллбар === */
+/* Utilities */
 .hide-scrollbar::-webkit-scrollbar { display: none; }
 .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-
-*::-webkit-scrollbar { height: 6px; width: 6px; }
-*::-webkit-scrollbar-corner { background: transparent; }
-*::-webkit-scrollbar-track { background: transparent; border-radius: 999px; }
-*::-webkit-scrollbar-thumb { background: rgb(var(--control-neutral)); border-radius: 999px; }
-@supports (-moz-appearance: none) {
-    * { scrollbar-width: thin; scrollbar-color: rgb(var(--control-neutral)) transparent; }
-}
-body::-webkit-scrollbar { display: none; }
-
-/* === Анимации === */
 .transition-all { transition-property: all; transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1); transition-duration: 0.3s; }
-@keyframes wheel-spin { 0% { transform: rotate(0deg); } to { transform: rotate(1turn); } }
-.animate-wheel-spin { animation: wheel-spin 4s linear infinite; }
-@keyframes wheel-spin-gift { 0% { transform: rotate(0deg); opacity: 0; } 25% { transform: rotate(90deg); opacity: 1; } 50% { transform: rotate(180deg); opacity: 0; } 75% { transform: rotate(270deg); opacity: 1; } to { transform: rotate(1turn); opacity: 0; } }
-.animate-wheel-spin-gift { animation: wheel-spin-gift 4s linear infinite; }
-@keyframes wheel-spin-light { 0% { opacity: 0; } 50% { opacity: 1; } to { opacity: 0; } }
-.animate-wheel-spin-light { animation: wheel-spin-light 2s linear infinite; }
 
-/* === Классы Tailwind (упрощенные) === */
+/* Custom Classes mimicking Tailwind for speed */
 .bg-bg-primary { background-color: rgb(var(--bg-primary)); }
 .bg-bg-secondary { background-color: rgb(var(--bg-secondary)); }
 .bg-bg-elevated { background-color: rgb(var(--bg-elevated)); }
@@ -128,7 +49,7 @@ body::-webkit-scrollbar { display: none; }
 .bg-control-neutral-hover { background-color: rgba(var(--control-neutral-hover)); }
 .text-btn-content-accent { color: rgb(var(--bg-accent)); }
 
-/* === FAQ SECTION (из mainjtn.css) === */
+/* FAQ Section Styles from donor */
 .faq-section { margin-top: 4rem; margin-bottom: 4rem; background: transparent; }
 .faq-container { margin: 0 auto; padding: 0 1rem; }
 .faq-title { font-size: 2rem; font-weight: 700; text-align: center; margin-bottom: 2.5rem; color: #ffffff; letter-spacing: -0.3px; text-shadow: 0 0 8px rgba(59, 130, 246, 0.25); }
@@ -143,46 +64,17 @@ body::-webkit-scrollbar { display: none; }
 @media (max-width: 900px) { .faq-grid { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); } }
 @media (max-width: 600px) { .faq-title { font-size: 1.6rem; margin-bottom: 2rem; } }
 
-/* === Таблицы (из mainjtn.css) === */
-table { width: 100%; border-collapse: collapse; margin: 2rem 0; background: #101317; border-radius: 12px; overflow: hidden; font-size: 0.95rem; }
-thead th { background: #1a1f25; color: #fff; font-weight: 600; text-align: left; padding: 0.9rem 1rem; border-right: 1px solid rgba(255, 255, 255, 0.08); }
-thead th:last-child { border-right: none; }
-tbody td { color: #c5c8cc; padding: 0.9rem 1rem; border-top: 1px solid rgba(255, 255, 255, 0.08); border-right: 1px solid rgba(255, 255, 255, 0.08); }
-tbody td:last-child { border-right: none; }
-tbody tr:hover td { background: rgba(59, 130, 246, 0.08); transition: background 0.3s ease; }
-@media (max-width: 768px) {
-    table, thead, tbody, th, td, tr { display: block; width: 100%; }
-    thead { display: none; }
-    tbody tr { background: #101317; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 0.75rem 1rem; margin-bottom: 1rem; }
-    tbody td { border: none; display: flex; justify-content: space-between; align-items: center; padding: 0.6rem 0; font-size: 0.95rem; border-bottom: 1px solid rgba(255, 255, 255, 0.08); position: relative; }
-    tbody td:last-child { border-bottom: none; }
-    tbody td::before { content: attr(data-label); color: #3b82f6; font-weight: 600; flex-basis: 50%; text-align: left; padding-right: 0.75rem; border-right: 1px solid rgba(255, 255, 255, 0.08); margin-right: 0.75rem; }
-}
-
-/* === Контент постов (из mainjtn.css) === */
-.post-content img.alignleft { float: left; margin: 0.5em 1.2em 1em 0; display: inline-block; }
-.post-content img.alignright { float: right; margin: 0.5em 0 1em 1.2em; display: inline-block; }
-.post-content img.aligncenter { display: block; margin-left: auto; margin-right: auto; clear: both; }
-.post-content figure.alignleft { float: left; margin: 0.5em 1.2em 1em 0; }
-.post-content figure.alignright { float: right; margin: 0.5em 0 1em 1.2em; }
-.post-content figure.aligncenter { display: block; margin-left: auto; margin-right: auto; clear: both; }
-.post-content p { margin-top: 0; line-height: 1.75; color: rgb(230, 230, 230); }
-.post-content ul, .post-content ol { margin: 1.2em 0; padding-left: 1.6em; list-style-position: inside; }
-.post-content h2, .post-content h3, .post-content h4 { font-weight: 600; line-height: 1.3; color: #fff; margin-top: 1.6em; margin-bottom: 0.6em; }
-.post-content h2 { font-size: 1.6rem; padding-left: 10px; }
-.post-content h3 { font-size: 1.3rem; padding-left: 8px; }
-.post-content h4 { font-size: 1.1rem; padding-left: 6px; }
-.post-content a { color: rgb(56, 160, 255); text-decoration: underline; transition: color 0.2s ease; }
-.post-content a:hover { color: rgb(110, 190, 255); }
-.post-content blockquote { margin: 2em 0; padding: 1.2em 1.5em; border-left: 4px solid rgb(0, 140, 255); background: rgba(255, 255, 255, 0.07); color: rgb(220, 220, 220); font-style: italic; border-radius: 8px; box-shadow: 0 0 15px rgba(0, 0, 0, 0.3); transition: background 0.3s ease; }
-.post-content blockquote:hover { background: rgba(255, 255, 255, 0.1); }
-
-/* === Mobile Menu Styles (из донора) === */
-#tonplay-overlay { position: fixed; inset: 0; visibility: hidden; opacity: 0; transition: opacity .35s ease, visibility .35s ease; z-index: 200; display: flex; align-items: flex-end; justify-content: center; pointer-events: none; }
-#tonplay-overlay.active { visibility: visible; opacity: 1; pointer-events: auto; }
-#tonplay-panel { background: #111315; width: 100%; height: calc(var(--vh, 1vh) * 100); transform: translateY(100%); transition: transform .4s ease; font-family: 'Inter', sans-serif; color: #fff; position: fixed; bottom: 0; left: 0; right: 0; display: flex; flex-direction: column; overflow: hidden; z-index: 1; padding-bottom: 40px; }
-#tonplay-overlay.active #tonplay-panel { transform: translateY(0); }
+/* Mobile Menu Styles */
+#mobile-menu-overlay { position: fixed; inset: 0; visibility: hidden; opacity: 0; transition: opacity .35s ease, visibility .35s ease; z-index: 200; display: flex; align-items: flex-end; justify-content: center; pointer-events: none; }
+#mobile-menu-overlay.active { visibility: visible; opacity: 1; pointer-events: auto; }
+#mobile-menu-panel { background: #111315; width: 100%; height: calc(var(--vh, 1vh) * 100); transform: translateY(100%); transition: transform .4s ease; font-family: 'Inter', sans-serif; color: #fff; position: fixed; bottom: 0; left: 0; right: 0; display: flex; flex-direction: column; overflow: hidden; z-index: 1; padding-bottom: 40px; }
+#mobile-menu-overlay.active #mobile-menu-panel { transform: translateY(0); }
 .menu-scroll { flex: 1; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 0px 0 30px; }
+.menu-header { display: flex; justify-content: space-between; align-items: center; padding: 16px 20px; }
+.menu-logo { width: 90px; }
+.menu-actions button { font-size: 14px; font-weight: 500; border-radius: 8px; padding: 6px 12px; margin-left: 8px; cursor: pointer; }
+.btn-login { background: #2b2f35; color: #fff; border: none; }
+.btn-register { background: #007aff; color: #fff; border: none; }
 .menu-tabs { display: flex; gap: 4px; margin: 16px 20px; background: #1c1f24; border-radius: 10px; padding: 4px; }
 .menu-tab { flex: 1; text-align: center; padding: 8px 0; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 14px; }
 .menu-tab.active { background: #007aff; color: #fff; }
