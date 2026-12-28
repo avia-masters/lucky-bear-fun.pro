@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ru-RU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Бонусы Lucky Bear — Калькулятор вейджера и условия отыгрыша</title>
+<meta name="description" content="Калькулятор оборота для бонусов Лаки Бир. Рассчитай вейджер, узнай реальные условия отыгрыша и проверь промокоды. Все виды бонусов и кэшбэка.">
+<meta name="keywords" content="промокод, кэшбэк, фриспины, депозит, приветственный бонус, программа лояльности, вейджер">
+<meta name="theme-color" content="#f5faff">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="format-detection" content="telephone=no">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Бонусы и Калькулятор Вейджера Lucky Bear">
+<meta property="og:description" content="Рассчитай свой бонус в Лаки Бир. Калькулятор оборота, условия отыгрыша и актуальные промокоды.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lucky-bear-fun.pro/bonus.html">
+<meta property="og:locale" content="ru_RU">
+<link rel="canonical" href="https://lucky-bear-fun.pro/bonus.html">
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="preload" as="font" type="font/woff" href="images/display.woff" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+   ym(116171946, "init", {
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true,
+        webvisor:true
+   });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/116171946" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+<style>
+/* Стили специально для калькулятора */
+.tool{border:1px solid var(--rule);border-radius:var(--r);padding:clamp(1.55rem,3.35vw,3.3rem);margin-top:2.1rem;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:7%;box-shadow:0 10px 32px #37619709;background:white}
+legend,.field-title{padding:0;font-weight:700;margin-bottom:.65rem;display:block}
+.switch{gap:4px;padding:4px;background:var(--soft);border-radius:15px;flex-wrap:wrap;display:flex}
+.switch label,.switch button{flex:1;position:relative;cursor:pointer}
+.switch input{opacity:0;position:absolute;width:100%;height:100%;margin:0;left:0;top:0;cursor:pointer}
+.switch button,.switch span{text-align:center;min-height:44px;padding:.6rem .68rem;font-size:.95rem;border-radius:11px;color:var(--quiet)}
+.switch :checked+span,.switch button[aria-pressed=true]{background:white;box-shadow:0 2px 7px #1b417c17;color:var(--darkblue);font-weight:700}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-block:1.3rem}
+.fields label{display:block;font-size:.93rem;font-weight:700}
+.fields input{color:var(--ink);font-weight:400;display:block;font-size:1rem;width:100%;padding:.8rem 1rem;border:1px solid #bdcada;border-radius:12px;background:white;line-height:1.5;margin-top:.38rem}
+input[aria-invalid=true]{border-color:#c74434;box-shadow:0 0 0 1px #c74434}
+.output{display:flex;flex-direction:column;background:var(--night);color:white;gap:15px;border-radius:18px;padding:clamp(1.5rem,2.8vw,2.7rem);overflow-wrap:anywhere}
+.output span{font-size:1.08rem;font-weight:700}
+.output output{font:700 clamp(2.1rem,3.55vw,3.45rem)/1.12 var(--display);color:#7bb8ff;letter-spacing:-.05em}
+.output p{color:#f5f8ff}
+.output .caution{font-size:.95rem;color:#d2dfef;margin-top:auto;padding-top:1.55rem;border-top:1px solid #ffffff30}
+#invalid{color:#ffc5b3}
+#formula:empty{display:none}
+.minor{font-size:.92rem;color:var(--darkblue);font-weight:700;background:none;border:none;cursor:pointer;display:flex;align-items:center;gap:8px;margin-top:1rem}
+@media(max-width:800px){.tool{grid-template-columns:1fr;gap:2rem}}
+</style>
+</head>
+<body data-page="bonus">
+<a class="skip" href="#content">Перейти к содержанию</a>
+<header><div class="wrap bar">
+<a class="brand" aria-label="Lucky Bear, главная" href="/"><img src="images/menu-logo.png" width="638" height="129" alt="Lucky Bear"></a>
+<nav id="menu" aria-label="Главное меню">
+    <a href="index.html">Главная</a>
+    <a href="games.html">Игры</a>
+    <a href="bonus.html" aria-current="page">Бонусы</a>
+    <a href="app.html">Приложение</a>
+    <a href="mirror.html">Зеркало</a>
+    <a href="reviews.html">Отзывы</a>
+</nav>
+<div class="actions nav-actions">
+    <button class="round" id="search-btn" type="button" aria-label="Открыть поиск" aria-haspopup="dialog"><svg class="ico i-search" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7.1"/><path d="m16 16 5.4 5.4"/></svg></button>
+    <a class="btn login" href="./reg.html" rel="sponsored nofollow noopener noreferrer" aria-label="Вход в Lucky Bear · партнёрская ссылка · 18+"><svg class="ico i-user" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7.7" r="4"/><path d="M4.5 21C5 12.7 19 12.7 19.5 21"/></svg>Вход</a>
+    <button class="round" id="hamburger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Меню"><svg class="ico i-menu" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="ico i-close" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+</div>
+</div></header>
+
+<main id="content">
+<section class="hero" style="min-height: 40vh; padding-top: 100px;">
+<div class="ambient" aria-hidden="true">
+    <i class="spark s1"></i><i class="spark s2"></i><i class="spark s3"></i><i class="spark s4"></i>
+</div>
+<div class="hero-text wrap">
+    <h1><span>Бонусы</span> и Акции</h1>
+    <p>Щедрая программа лояльности и удобный калькулятор для расчета вейджера.</p>
+    <div class="actions">
+        <a class="btn" href="./reg.html" rel="sponsored nofollow noopener noreferrer">Забрать бонус</a>
+        <a class="btn outline" href="#calculator">Рассчитать вейджер</a>
+    </div>
+</div>
+</section>
+
+<!-- Секция Калькулятора -->
+<section class="wrap block" id="calculator">
+<h2>Калькулятор оборота (Вейджера)</h2>
+<p class="section-lead">Пример в рублях. Введите числа из правил акции, чтобы узнать реальный объем ставок, который нужно сделать для вывода средств.</p>
+<div class="tool">
+<form id="math" novalidate>
+    <fieldset>
+        <legend>База расчёта</legend>
+        <div class="switch">
+            <label><input name="base" type="radio" value="one" checked><span>Только бонус</span></label>
+            <label><input name="base" type="radio" value="both"><span>Бонус + Депозит</span></label>
+        </div>
+    </fieldset>
+    <div class="fields">
+        <label>Сумма бонуса, ₽<input type="text" inputmode="decimal" name="bonus" maxlength="12" value="1000" required></label>
+        <label hidden id="dep-field">Сумма депозита, ₽<input type="text" inputmode="decimal" name="deposit" maxlength="12" value="1000" required disabled></label>
+        <label>Вейджер (×)<input type="text" inputmode="decimal" name="factor" value="35" maxlength="8" required></label>
+        <label>Доля ставки в зачёт, %<input type="text" inputmode="decimal" name="share" value="100" maxlength="6" required></label>
+    </div>
+    <button type="reset" class="minor"><svg class="ico i-reset" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6M4 9a8.5 8.5 0 1 1 .4 6"/></svg>Сбросить значения</button>
+</form>
+<div class="output" role="status">
+    <span>Необходимый оборот ставок</span>
+    <output id="total">35 000 ₽</output>
+    <p id="formula">1000 × 35 ÷ 1 = 35 000 ₽</p>
+    <p id="invalid" hidden></p>
+    <p class="caution">Оборот показывает сумму всех ставок. Реальные деньги можно потерять задолго до выполнения условия. Играйте ответственно.</p>
+</div>
+</div>
+</section>
+
+<section class="wrap block">
+    <div class="post-content max-w-[900px] mx-auto">
+        
+        <!-- Блок 1: Введение -->
+        <section aria-label="О бонусах" class="mb-12">
+            <h3 style="font-size: 2rem; margin-bottom: 1rem;">Бонусная программа Lucky Bear — Промокоды, Кэшбэк и Условия Отрыгрыша</h3>
+            <p>Добро пожаловать в раздел бонусов Lucky Bear Casino, где каждый игрок может получить максимальную выгоду от своей игры. Мы разработали одну из самых щедрых программ лояльности на рынке, чтобы сделать ваш игровой процесс не только увлекательным, но и максимально прибыльным. Активируйте свой эксклюзивный промокод при пополнении счета и получите увеличение баланса до 360% на первый депозит. Новый приветственный бонус делится на несколько частей, что позволяет растянуть удовольствие от игры и увеличить шансы на успех. Постоянным клиентам доступен еженедельный кэшбэк, который возвращает часть потраченных средств на основной баланс без дополнительного вейджера. Не упустите шанс получить пакет фриспинов за активность в игре или участие в ежедневных турнирах с крупными призовыми фондами.</p>
+            
+            <p>Наша бонусная система создана с учетом потребностей как новичков, так и опытных игроков. Для тех, кто только начинает свой путь в мире азарта, мы предлагаем стартовые пакеты, которые позволяют ознакомиться с платформой с минимальными рисками. Опытные пользователи оценят наши регулярные акции, reload-бонусы и специальные предложения к праздникам. Каждый промокод — это ваш ключ к дополнительным возможностям, поэтому мы рекомендуем регулярно проверять раздел акций и подписываться на наши уведомления в Telegram, чтобы не пропустить самые выгодные предложения. Мы постоянно обновляем список доступных акций, чтобы каждый пользователь мог найти предложение, которое идеально подходит под его стиль игры и предпочтения. Наши маркетологи тщательно анализируют обратную связь от игроков, чтобы создавать такие условия, которые будут действительно полезны и интересны для нашей аудитории.</p>
+        </section>
+
+        <!-- Блок 2: Программа лояльности -->
+        <section aria-label="Программа лояльности" class="mb-12">
+            <h4 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--bg-accent);">Как работает программа лояльности и VIP-уровни</h4>
+            <p>Наша программа лояльности имеет несколько уровней, каждый из которых открывает новые привилегии: от повышенных лимитов на вывод средств до персонального менеджера и индивидуальных подарков. Чем больше вы играете, тем выше ваш статус и тем выгоднее становятся условия обмена баллов на реальные деньги. Следите за обновлениями, чтобы не пропустить выгодный промокод на праздничные акции и специальные предложения для VIP-игроков. Все бонусы казино имеют прозрачные условия отыгрыша, которые можно легко рассчитать с помощью нашего встроенного калькулятора вейджера.</p>
+            
+            <p>VIP-статус в Lucky Bear — это не просто красивая надпись, а реальные преимущества. Игроки высокого уровня получают приоритетную обработку заявок на вывод средств, доступ к закрытым турнирам с увеличенными призовыми фондами и персональные подарки на день рождения. Наш персональный менеджер всегда на связи, чтобы помочь с любыми вопросами и предложить индивидуальные условия сотрудничества. Переход на новый уровень происходит автоматически по мере накопления очков лояльности, которые начисляются за каждую сделанную ставку. Чем выше ваш уровень, тем быстрее растут ваши баллы и тем более эксклюзивные награды вы можете получить. Это наша благодарность за то, что вы выбираете именно нас. На высших уровнях VIP-клуба игроки получают доступ к уникальным мероприятиям, закрытым вечеринкам и даже личным встречам с представителями бренда.</p>
+        </section>
+
+        <!-- Блок 3: Правила -->
+        <section aria-label="Правила бонусов" class="mb-12">
+            <h4 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--bg-accent);">Что важно проверить в правилах бонусов?</h4>
+            <p>Множитель (вейджер) — это лишь одно из условий. Для успешного вывода средств важны и другие пункты. Обычно вейджер применяется только к сумме бонуса, но в некоторых акциях требуется отыгрыш суммы "Бонус + Депозит". Это значительно увеличивает необходимый оборот. Всегда читайте мелкий шрифт в условиях акции. Также обращайте внимание на лимиты максимальной ставки при игре на бонусные средства. Превышение этого лимита может привести к аннулированию бонуса и выигрыша. Наша цель — сделать игру честной и понятной для каждого пользователя Lucky Bear Casino.</p>
+            
+            <p>Кроме того, обратите внимание на срок действия бонуса. У каждого предложения есть свое время жизни, после которого неиспользованные средства и выигранные с них призы могут быть аннулированы. Планируйте свою игру так, чтобы успеть выполнить все условия в отведенное время. Также помните, что некоторые игры могут быть исключены из списка разрешенных для отыгрыша бонусов, поэтому перед началом игры обязательно ознакомьтесь с полным списком ограничений в пользовательском соглашении. Мы стремимся к полной прозрачности, поэтому все условия всегда доступны в открытом доступе и не скрыты в сложных юридических формулировках. Наша служба поддержки готова ответить на любые вопросы по правилам использования бонусов в режиме 24/7, чтобы вы никогда не чувствовали себя неуверенно.</p>
+        </section>
+
+        <!-- Блок 4: Стратегии -->
+        <section aria-label="Стратегии" class="mb-12">
+            <h4 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--bg-accent);">Стратегии эффективного использования бонусов</h4>
+            <p>Чтобы максимизировать пользу от бонусов, рекомендуется комбинировать различные типы предложений. Например, используйте фриспины для тестирования новых слотов без риска собственными средствами, а кэшбэк позволять себе играть более смело, зная, что часть проигрыша вернется на счет. Грамотное управление банкроллом в сочетании с бонусными предложениями — залог долгосрочного успеха и удовольствия от игры в Lucky Bear.</p>
+            
+            <p>Не забывайте, что депозит с бонусом часто дает больше возможностей для игры на высоких ставках, что может привести к более значительным выигрышам. Однако всегда соблюдайте меру и играйте ответственно. Бонусы — это отличный инструмент для развлечения и увеличения игрового времени, но они не гарантируют выигрыш. Используйте их с умом, и пусть удача будет на вашей стороне! Также стоит учитывать волатильность игр: для отыгрыша бонусов с высоким вейджером лучше подходят слоты со средней волатильностью, которые дают частые, хоть и небольшие выигрыши, позволяя дольше оставаться в игре и выполнять условия оборота. Профессиональные игроки рекомендуют дробить крупные бонусы на несколько сессий, чтобы снизить риск быстрой потери средств и увеличить шансы на попадание в бонусный раунд слота.</p>
+        </section>
+
+        <!-- Блок 5: Виды бонусов -->
+        <section aria-label="Виды бонусов">
+            <h4 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--bg-accent);">Виды бонусов в Lucky Bear Casino</h4>
+            <p>Помимо стандартных приветственных предложений, у нас есть множество других видов поощрений. Reload-бонусы доступны для постоянных игроков при каждом пополнении счета в определенные дни недели. Бонусы за восстановление позволяют вернуться в игру после перерыва с дополнительными средствами. А для самых активных участников мы проводим еженедельные гонки с призовыми фондами, которые распределяются между лидерами таблицы. Следите за нашим календарем акций, чтобы не пропустить ни одного выгодного предложения и всегда быть в курсе последних новостей мира Lucky Bear.</p>
+            
+            <p>Мы также предлагаем бонусы за приглашение друзей (реферальная программа), где вы получаете процент от депозитов приглашенных вами игроков. Это отличный способ зарабатывать, просто рекомендуя наше казино знакомым. Кроме того, в праздничные дни (Новый год, 8 марта, день рождения сайта) мы запускаем масштабные раздачи с огромными призовыми фондами, где каждый участник может стать обладателем ценного подарка или крупной денежной суммы. Наша команда маркетинга работает над тем, чтобы каждый месяц приносил вам новые сюрпризы и незабываемые эмоции.</p>
+        </section>
+
+    </div>
+</section>
+
+<section class="wrap feature">
+    <div class="feature-copy">
+        <h2>Актуальные бонусы</h2>
+        <p>Не забудь проверить раздел акций, возможно там есть предложения с более низким вейджером.</p>
+        <div class="actions">
+            <a class="btn" href="./reg.html">Получить бонус</a>
+            <a class="textlink" href="promo.html">Проверить промокод</a>
+        </div>
+    </div>
+    <div class="feature-visual" aria-hidden="true"><img loading="lazy" src="images/gift.webp" alt="Подарок"></div>
+</section>
+
+</main>
+
+<footer><div class="wrap">
+<div class="footer-top"><a class="brand" aria-label="Lucky Bear, главная" href="/"><img src="images/menu-logo.png" width="638" height="129" alt="Lucky Bear"></a><nav aria-label="Разделы"><a href="index.html">Главная</a><a href="games.html">Игры</a><a href="bonus.html">Бонусы</a><a href="app.html">Приложение</a><a href="mirror.html">Зеркало</a><a href="reviews.html">Отзывы</a></nav><span class="age">18+</span></div>
+<nav class="other" aria-label="Полезные ссылки"><a href="mirror.html">Вход и адрес сайта</a><a href="reviews.html">Отзывы</a><a href="./reg.html">Поддержка</a><a href="./reg.html">Конфиденциальность</a></nav>
+<p>Независимый гид по Lucky Bear. Мы не представляем казино, не принимаем ставки и не управляем игровыми счетами. Мы можем получить вознаграждение за переход по партнёрским ссылкам на кнопках и карточках игр.</p>
+<p>Для аудитории 18+. Азартные игры могут вызвать зависимость и привести к потере денег.</p>
+</div></footer>
+
+<dialog id="search" aria-labelledby="search-title"><div class="dtop"><h2 id="search-title">Поиск по сайту</h2><button type="button" class="round" aria-label="Закрыть поиск" data-close><svg class="ico i-close" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div>
+ <label class="search-box"><svg class="ico i-search" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7.1"/><path d="m16 16 5.4 5.4"/></svg><input type="search" id="q" placeholder="Игра, бонус или вопрос" autocomplete="off" aria-label="Что найти"></label>
+ <div id="results" aria-live="polite"></div></dialog>
+
+<script>
+// Логика калькулятора
+(() => {
+  const form = document.getElementById('math');
+  if(!form) return;
+  
+  const fields = form.elements;
+  const depField = document.getElementById('dep-field');
+  
+  function toNumber(s, max) {
+    const str = s.trim().replace(',', '.');
+    const value = /^\d{1,9}(?:\.\d{1,2})?$/.test(str) ? Number(str) : NaN;
+    return value > 0 && value <= max ? value : NaN;
+  }
+
+  function calculate() {
+    const both = fields.base.value === 'both';
+    fields.deposit.disabled = !both;
+    depField.hidden = !both;
+
+    const b = toNumber(fields.bonus.value, 1000000);
+    const d = both ? toNumber(fields.deposit.value, 1000000) : 0;
+    const m = toNumber(fields.factor.value, 1000);
+    const share = toNumber(fields.share.value, 100);
+
+    // Формула: (Бонус [+ Депозит]) * Вейджер / (Доля/100)
+    const amount = ((b + (isNaN(d) ? 0 : d)) * (isNaN(m) ? 0 : m)) / ((isNaN(share) ? 100 : share) / 100);
+    
+    const ok = Number.isFinite(amount);
+    const invalidMsg = document.getElementById('invalid');
+    const totalOut = document.getElementById('total');
+    const formulaOut = document.getElementById('formula');
+
+    invalidMsg.hidden = ok;
+    
+    if (!ok) {
+      totalOut.textContent = '—';
+      formulaOut.textContent = '';
+      if(isNaN(share)) invalidMsg.textContent = 'Доля должна быть больше 0.';
+      else invalidMsg.textContent = 'Проверьте введенные данные.';
+      return;
+    }
+
+    const fmt = (n) => n.toLocaleString('ru-RU', {maximumFractionDigits: 2});
+    
+    let baseStr = both ? `(${fmt(b)} + ${fmt(d)})` : fmt(b);
+    let resultStr = fmt(amount) + ' ₽';
+    
+    // Проверка на очень большие числа
+    if(amount > 100000000) resultStr = 'Очень много ₽';
+
+    totalOut.textContent = resultStr;
+    formulaOut.textContent = `${baseStr} × ${fmt(m)} ÷ ${(share/100)} = ${resultStr}`;
+  }
+
+  form.addEventListener('input', calculate);
+  form.addEventListener('reset', () => setTimeout(calculate, 10));
+  
+  // Инициализация
+  calculate();
+})();
+</script>
+
+</body>
+</html>
